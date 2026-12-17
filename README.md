@@ -3,7 +3,7 @@
 An end-to-end data analysis project and interactive Streamlit dashboard for a Kenyan B2B wholesale distributor. This tool transforms 5,000 raw invoice lines into an executive-level business intelligence tool.
 
 ## 🔗 Live Demo
-👉 **[View the Live Dashboard](https://your-app-link-here.streamlit.app)** *(Replace after deployment)*
+👉 **[View the Live Dashboard](https://b2b-sales-dashboard.streamlit.app/)** 
 
 ## 📊 Key Business Insights (From the Data)
 - **Financial Pulse:** Total revenue is **KES 2.72M** with a healthy **28.5% profit margin**.
